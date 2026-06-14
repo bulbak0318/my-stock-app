@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"C:\\\\Users\\\\Administrator\\\\Desktop\\\\my-stock-app\"; Get-ChildItem -Recurse -File | Where-Object { $_.FullName -notmatch 'node_modules|\\\\.next' } | Select-Object FullName | ForEach-Object { $_.FullName.Replace\\('C:\\\\Users\\\\Administrator\\\\Desktop\\\\my-stock-app\\\\', ''\\) })"
+    ]
+  }
+}
